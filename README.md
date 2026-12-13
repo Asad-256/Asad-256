@@ -4,6 +4,7 @@ I code almost all my projects in C. I live in the terminal.
 # Tech stack
 ## Languages
 - C
+- D
 - C++
 - Python
 - Ruby
