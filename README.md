@@ -11,4 +11,4 @@ I code almost all my projects in C. I live in the terminal.
 - Assembly
 - Lua
 ## Preferred editor and plugins
-Vim with [lexima.vim](github.com/cohama/lexima.vim), [vim-surround](github.com/tpope/vim-surround) and [vim-commentary](github.com/tpope/vim-commentary)
+Vim with [lexima.vim](https://github.com/cohama/lexima.vim), [vim-surround](https://github.com/tpope/vim-surround) and [vim-commentary](https://github.com/tpope/vim-commentary)
