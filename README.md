@@ -1,10 +1,9 @@
 # About me
-I code almost all my projects in C. I live in the terminal.
+I code almost all my projects in C. I live in the terminal. I always fix every 'issue' my code has, even compiler warnings. 
 
 # Tech stack
 ## Languages
 - C
-- D
 - C++
 - Python
 - Ruby
